@@ -3,7 +3,7 @@ name = "codeskd"
 version = "0.2.2"
 edition = "2024"
 description = "Codesk execution daemon for coding-agent runs"
-license = "MIT"
+license-file = "../../LICENSE"
 repository = "https://github.com/dat-lequoc/codesk"
 
 [dependencies]

@@ -3,7 +3,7 @@ name = "codesk-desktop"
 version = "0.2.2"
 edition = "2024"
 description = "Codesk desktop control plane for coding agents"
-license = "MIT"
+license-file = "../LICENSE"
 repository = "https://github.com/dat-lequoc/codesk"
 
 [build-dependencies]

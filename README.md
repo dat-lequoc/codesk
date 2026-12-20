@@ -1,6 +1,6 @@
 # Codesk
 
-> Open-source control plane for coding agents, local or remote.
+> Source-available control plane for coding agents, local or remote.
 
 Codesk is a desktop app for running, monitoring, inspecting, and steering coding-agent harnesses from one place. The agent stays on the machine where the project lives—your laptop, workstation, or VPS—and Codesk connects locally or over SSH.
 
@@ -179,4 +179,4 @@ The daemon binds to loopback and is reached through SSH forwarding. Every route 
 - [Performance benchmark](./docs/performance-benchmark.md)
 - [Contributing](./CONTRIBUTING.md)
 - [Security policy](./SECURITY.md)
-- [License](./LICENSE)
+- [License](./LICENSE) — MITNC-1.0 for LE Quoc Dat’s work and MIT for other contributors’ work

@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.2.2",
   "description": "Open-source control plane for coding agents, local or remote.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/dat-lequoc/codesk.git"
